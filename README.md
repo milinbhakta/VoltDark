@@ -30,6 +30,40 @@ VoltDark draws inspiration from:
 
 *Screenshots coming soon*
 
+## VoltDark for opencode
+
+An opencode TUI port of VoltDark lives in [`opencode-theme/voltdark.json`](opencode-theme/voltdark.json).
+It maps the VS Code palette (pure-black `#000000` background, electric-blue
+`#87B1C8` accents, lime-yellow `#cdff5c` strings, cyan `#6dfff8` types,
+gold `#fabf46` functions, red `#eb5757` keywords, pink `#cf256d` numbers) to
+all 50 opencode theme tokens, with a readable light-mode fallback.
+
+**Use in this project:** already wired via `.opencode/themes/voltdark.json` +
+`.opencode/tui.json` (`{ "theme": "voltdark" }`). Launch `opencode` here and
+run `/themes` → `voltdark`.
+
+**Install globally:**
+
+```bash
+mkdir -p ~/.config/opencode/themes
+cp opencode-theme/voltdark.json ~/.config/opencode/themes/voltdark.json
+# then in opencode TUI: /themes → voltdark
+# or: ./opencode-theme/install.sh --use
+```
+
+**Install per-project:**
+
+```bash
+mkdir -p .opencode/themes
+cp opencode-theme/voltdark.json .opencode/themes/voltdark.json
+# optional: echo '{ "$schema": "https://opencode.ai/tui.json", "theme": "voltdark" }' > .opencode/tui.json
+```
+
+**Publish / share:** commit `opencode-theme/voltdark.json` and point others at
+this repo, a gist of that single file, or
+[opencode-theme-studio](https://github.com/kkugot/opencode-theme-studio) for a
+shareable preview link.
+
 ## Feedback & Contributions
 
 If you find any issues or have suggestions for improvements, please open an issue on the [GitHub repository](https://github.com/milinbhakta/voltdark).
