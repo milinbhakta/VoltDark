@@ -59,6 +59,19 @@ cp opencode-theme/voltdark.json .opencode/themes/voltdark.json
 # optional: echo '{ "$schema": "https://opencode.ai/tui.json", "theme": "voltdark" }' > .opencode/tui.json
 ```
 
+## VoltDark for Ghostty
+
+A Ghostty theme is available at [`ghostty-theme/VoltDark`](ghostty-theme/VoltDark).
+Install it in Ghostty's user themes directory and select it by name:
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ghostty-theme/VoltDark ~/.config/ghostty/themes/VoltDark
+```
+
+Add `theme = VoltDark` to your Ghostty configuration, then reload the
+configuration.
+
 **Publish / share:** commit `opencode-theme/voltdark.json` and point others at
 this repo, a gist of that single file, or
 [opencode-theme-studio](https://github.com/kkugot/opencode-theme-studio) for a
