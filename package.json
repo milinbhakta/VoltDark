@@ -21,9 +21,12 @@
   "scripts": {
     "build": "tsx scripts/index.ts",
     "dev": "tsx watch scripts/index.ts",
-    "vscode:prepublish": "pnpm run build",
-    "lint": "eslint .",
-    "prepublishOnly": "pnpm run build",
+    "vscode:prepublish": "pnpm run verify",
+    "lint": "tsc",
+    "test": "tsx --test tests/**/*.test.ts",
+    "check": "pnpm run lint && pnpm run test",
+    "verify": "pnpm run build && pnpm run check",
+    "prepublishOnly": "pnpm run verify",
     "release": "bumpp --all --changelog",
     "package": "vsce package --no-dependencies"
   },
