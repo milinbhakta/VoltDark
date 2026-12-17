@@ -23,7 +23,7 @@
     "dev": "tsx watch scripts/index.ts",
     "vscode:prepublish": "pnpm run verify",
     "lint": "tsc",
-    "test": "tsx --test tests/**/*.test.ts",
+    "test": "tsx --test tests/*.test.ts",
     "check": "pnpm run lint && pnpm run test",
     "verify": "pnpm run build && pnpm run check",
     "prepublishOnly": "pnpm run verify",
