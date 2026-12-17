@@ -2,6 +2,16 @@
 
 All notable changes to the "VoltDark" extension will be documented in this file.
 
+## [2.0.4] - 2026-12-17
+### Added
+- Include the OpenCode and Ghostty/Rex themes in GitHub Releases
+
+### Changed
+- Update the OpenCode theme and installer for OpenCode V2
+
+### Fixed
+- Correct pnpm setup and test discovery in the verification workflow
+
 ## [2.0.2] - 2025-10-28
 ### Added
 - Initial bump configuration file for automated versioning

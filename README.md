@@ -32,23 +32,17 @@ VoltDark draws inspiration from:
 
 ## VoltDark for opencode
 
-An opencode TUI port of VoltDark lives in [`opencode-theme/voltdark.json`](opencode-theme/voltdark.json).
-It maps the VS Code palette (pure-black `#000000` background, electric-blue
-`#87B1C8` accents, lime-yellow `#cdff5c` strings, cyan `#6dfff8` types,
-gold `#fabf46` functions, red `#eb5757` keywords, pink `#cf256d` numbers) to
-all 50 opencode theme tokens, with a readable light-mode fallback.
-
-**Use in this project:** already wired via `.opencode/themes/voltdark.json` +
-`.opencode/tui.json` (`{ "theme": "voltdark" }`). Launch `opencode` here and
-run `/themes` → `voltdark`.
+An OpenCode V2 CLI theme lives in [`opencode-theme/voltdark.json`](opencode-theme/voltdark.json).
+It maps the VS Code palette to OpenCode's semantic tokens, with dark and light modes.
+The theme file is also attached to each GitHub Release.
 
 **Install globally:**
 
 ```bash
 mkdir -p ~/.config/opencode/themes
 cp opencode-theme/voltdark.json ~/.config/opencode/themes/voltdark.json
-# then in opencode TUI: /themes → voltdark
-# or: ./opencode-theme/install.sh --use
+# Then in OpenCode: /themes → voltdark
+# Or run: ./opencode-theme/install.sh --use
 ```
 
 **Install per-project:**
@@ -56,8 +50,12 @@ cp opencode-theme/voltdark.json ~/.config/opencode/themes/voltdark.json
 ```bash
 mkdir -p .opencode/themes
 cp opencode-theme/voltdark.json .opencode/themes/voltdark.json
-# optional: echo '{ "$schema": "https://opencode.ai/tui.json", "theme": "voltdark" }' > .opencode/tui.json
+# Then select voltdark with /themes
 ```
+
+OpenCode V2 stores theme selection globally in `~/.config/opencode/cli.json`;
+project-local theme files make a theme available but do not select it automatically.
+The installer preserves existing CLI settings; choose the theme with `/themes` if needed.
 
 ## VoltDark for Ghostty
 
@@ -80,7 +78,17 @@ Rex can import the existing [Ghostty theme](ghostty-theme/VoltDark) directly:
 2. Select `ghostty-theme/VoltDark` from this repository.
 3. Under Settings > Themes > Dark Mode, select VoltDark.
 
-See the [Rex theme settings](https://www.superlogical.com/rex/docs/reference/mac-settings#themes) for details.
+See the [Rex theme settings](https://www.superlogical.com/rex/docs/reference/mac-settings#themes) for details. The Ghostty theme is also attached to each GitHub Release.
+
+## Releasing
+
+Pushing a `v*` tag publishes to the VS Code Marketplace. The version in
+`package.json` must be new to the Marketplace, and the GitHub Actions repository
+secret `VSCE_PAT` must be configured. After publishing, the workflow creates a
+GitHub Release with the VSIX and the OpenCode and Ghostty/Rex theme files.
+
+Microsoft plans to retire global Azure DevOps PATs on January 27, 2027; the
+VS Code job will need [trusted publishing](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publish-with-github-actions-and-trusted-publishing) before then.
 
 ## Feedback & Contributions
 
