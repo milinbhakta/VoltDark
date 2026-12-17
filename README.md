@@ -72,10 +72,15 @@ cp ghostty-theme/VoltDark ~/.config/ghostty/themes/VoltDark
 Add `theme = VoltDark` to your Ghostty configuration, then reload the
 configuration.
 
-**Publish / share:** commit `opencode-theme/voltdark.json` and point others at
-this repo, a gist of that single file, or
-[opencode-theme-studio](https://github.com/kkugot/opencode-theme-studio) for a
-shareable preview link.
+## VoltDark for Rex
+
+Rex can import the existing [Ghostty theme](ghostty-theme/VoltDark) directly:
+
+1. Open Rex Settings > Themes > Import Theme.
+2. Select `ghostty-theme/VoltDark` from this repository.
+3. Under Settings > Themes > Dark Mode, select VoltDark.
+
+See the [Rex theme settings](https://www.superlogical.com/rex/docs/reference/mac-settings#themes) for details.
 
 ## Feedback & Contributions
 
